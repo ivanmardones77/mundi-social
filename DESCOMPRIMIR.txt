@@ -1,0 +1,14 @@
+INSTRUCCIONES DE INSTALACIÓN
+
+1. Descomprime este archivo en tu carpeta del proyecto
+2. Cada carpeta (src/, worker/, public/, etc.) tiene los archivos modificados para MUNDI SOCIAL
+3. Reemplaza las carpetas en tu repositorio local
+4. Sube cada carpeta a GitHub desde la web (GitHub no soporta carpetas en la web, así que sube los archivos por carpeta)
+
+CAMBIOS REALIZADOS:
+- Nombre del hub: "KITTGAMES HUB" → "MUNDI SOCIAL"
+- Nombres de juegos: "KITT ..." → "MUNDI ..."
+- IDs internos se mantienen igual (kitt-run, kitt-surf, etc.) para no romper partidas/rankings/fantasmas
+- Claves localStorage (kgh.*) se mantienen igual
+
+NOTA: No cambies los IDs de los juegos ni las claves internas. Solo es branding visible.
