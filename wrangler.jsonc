@@ -1,6 +1,6 @@
 // Cloudflare Worker de KITTGAMES HUB: sirve el hub compilado (npm run build -> dist), las mesas online y la comunidad (amigos).
 {
-  "name": "kittgames-hub",
+  "name": "mundi-social",
   "main": "worker/index.ts",
   "compatibility_date": "2026-11-01",
   "assets": {
